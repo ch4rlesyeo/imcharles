@@ -25,7 +25,7 @@ const Footer: FC = () => {
             <IoLogoInstagram size={24} />
           </a>
           <a
-            href="https://github.com/ch4rlesyeo/imcharles-website"
+            href="https://github.com/ch4rlesyeo/imcharles"
             target="__blank"
           >
             <IoLogoGithub size={24} />
